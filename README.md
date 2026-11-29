@@ -3,23 +3,24 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	ProLiant DL360 Gen10 	(SN: SGH015Y4FD)
+	ProLiant DL360 Gen10 	(SN: SGH015Y4GZ)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	27 November 2026, Friday, 09:02 (UTC)
+	29 November 2026, Sunday, 13:47 (UTC)
 
-	Intel(R) Xeon(R) Gold 6144 CPU @ 3.50GHz
-	Sockets: 2, Cores per socket: 8
+	Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+	Sockets: 2, Cores per socket: 18
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 0.59 0.25 0.10
+	Load Average (1m, 5m, 15m): 0.70 0.29 0.11
 
-	Memory size: 62.56 GiB
-	Memory used: 3.40 GiB
-	Memory free: 59.13 GiB
+	Memory size: 62.55 GiB
+	Memory used: 3.89 GiB
+	Memory free: 58.63 GiB
 
 	Drives:
-		Drive: /dev/sda (0.00 GiB)
-		Drive: /dev/sdb (29.30 GiB)
+		Drive: /dev/sda (894.25 GiB)
+		Drive: /dev/sdb (0.00 GiB)
+		Drive: /dev/sdc (29.30 GiB)
 
 	Network Interfaces:
 		lo (00:00:00:00:00:00)
@@ -27,24 +28,25 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno5 (48:df:37:9c:f2:4a)
-		IPv4: 192.168.5.39/24
-		RX: 0.01 GiB, TX: 0.00 GiB
-
-		eno6 (48:df:37:9c:f2:4b)
-		IPv4: 192.168.5.38/24
+		eno5 (48:df:37:ac:19:fe)
+		IPv4: 192.168.5.6/24
 		RX: 0.00 GiB, TX: 0.00 GiB
+
+		eno6 (48:df:37:ac:19:ff)
+		IPv4: 192.168.5.7/24
+		RX: 0.01 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
-ПАМЯТЬ 08 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 8
-ПАМЯТЬ 20 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 8
-ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6144 CPU @ 3.50GHz
-ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6144 CPU @ 3.50GHz
-ПЛАТФОРМА ProLiant DL360 Gen10 - SGH015Y4FD
+ПАМЯТЬ 08 | 32 GB - 2400 - DDR4 2400 - PROC 1 DIMM 8
+ПАМЯТЬ 20 | 32 GB - 2400 - DDR4 2400 - PROC 2 DIMM 8
+ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
+ПЛАТФОРМА ProLiant DL360 Gen10 - SGH015Y4GZ
+ДИСК (894.25 GiB)
 ДИСК (0.00 GiB)
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-11-27 09:02:30
+2026-11-29 13:47:27
