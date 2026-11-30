@@ -3,19 +3,19 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	ProLiant DL380 Gen10 	(SN: CZ382568C7)
+	ProLiant DL380 Gen10 	(SN: CZ38245DTX)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	30 November 2026, Monday, 13:12 (UTC)
+	30 November 2026, Monday, 13:23 (UTC)
 
 	Intel(R) Xeon(R) Gold 6254 CPU @ 3.10GHz
 	Sockets: 2, Cores per socket: 18
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 0.83 0.81 0.37
+	Load Average (1m, 5m, 15m): 1.77 0.91 0.36
 
 	Memory size: 377.42 GiB
-	Memory used: 5.64 GiB
-	Memory free: 373.08 GiB
+	Memory used: 5.87 GiB
+	Memory free: 372.85 GiB
 
 	Drives:
 		Drive: /dev/sda (0.00 GiB)
@@ -27,23 +27,23 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno1 (b8:83:03:46:69:d6)
-		IPv4: 192.168.5.38/24
-		RX: 0.02 GiB, TX: 0.00 GiB
+		eno1 (b8:83:03:45:a0:0c)
+		IPv4: 192.168.5.86/24
+		RX: 0.01 GiB, TX: 0.00 GiB
 
-		eno2 (b8:83:03:46:69:d7)
+		eno2 (b8:83:03:45:a0:0d)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno3 (b8:83:03:46:69:d8)
+		eno3 (b8:83:03:45:a0:0e)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno4 (b8:83:03:46:69:d9)
+		eno4 (b8:83:03:45:a0:0f)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno5 (48:df:37:29:be:84)
+		eno5 (48:df:37:32:22:3c)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno6 (48:df:37:29:be:85)
+		eno6 (48:df:37:32:22:3d)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
@@ -62,10 +62,10 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 ПАМЯТЬ 24 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 12
 ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6254 CPU @ 3.10GHz
 ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6254 CPU @ 3.10GHz
-ПЛАТФОРМА ProLiant DL380 Gen10 - CZ382568C7
+ПЛАТФОРМА ProLiant DL380 Gen10 - CZ38245DTX
 ДИСК (0.00 GiB)
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-11-30 13:12:51
+2026-11-30 13:23:30
