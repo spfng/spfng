@@ -3,28 +3,24 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	B7129F83AV8E4HR-N-HE 	(SN: TCO2614G0061)
+	ProLiant DL360 Gen9 	(SN: 6CU814K4EL)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	2 December 2026, Wednesday, 11:37 (UTC)
+	2 December 2026, Wednesday, 14:20 (UTC)
 
-	Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz
-	Sockets: 2, Cores per socket: 28
+	Intel(R) Xeon(R) CPU E5-2667 v4 @ 3.20GHz
+	Sockets: 2, Cores per socket: 8
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 1.34 0.62 0.24
+	Load Average (1m, 5m, 15m): 0.71 0.25 0.09
 
-	Memory size: 1007.53 GiB
-	Memory used: 8.69 GiB
-	Memory free: 1002.18 GiB
+	Memory size: 251.76 GiB
+	Memory used: 4.80 GiB
+	Memory free: 247.77 GiB
 
 	Drives:
-		Drive: /dev/sda (447.13 GiB)
-		Drive: /dev/sdb (447.13 GiB)
+		Drive: /dev/sda (0.50 GiB)
+		Drive: /dev/sdb (0.75 GiB)
 		Drive: /dev/sdc (29.30 GiB)
-		Drive: /dev/nvme2n1 (2980.82 GiB)
-		Drive: /dev/nvme0n1 (2980.82 GiB)
-		Drive: /dev/nvme1n1 (2980.82 GiB)
-		Drive: /dev/nvme3n1 (2980.82 GiB)
 
 	Network Interfaces:
 		lo (00:00:00:00:00:00)
@@ -32,51 +28,39 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		ens6f0 (50:d3:3b:00:1a:f2)
-		IPv4: 192.168.5.83/24
-		RX: 0.02 GiB, TX: 0.00 GiB
-
-		ens6f1 (50:d3:3b:00:1a:f3)
-		IPv4: 192.168.5.84/24
+		eno1 (ec:eb:b8:8a:eb:24)
+		IPv4: 192.168.5.13/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		ens6f2 (50:d3:3b:00:1a:f4)
-		IPv4: 192.168.5.85/24
+		eno2 (ec:eb:b8:8a:eb:25)
+		IPv4: 192.168.5.11/24
+		RX: 0.01 GiB, TX: 0.00 GiB
+
+		eno3 (ec:eb:b8:8a:eb:26)
+		IPv4: 192.168.5.12/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		ens6f3 (50:d3:3b:00:1a:f5)
-		IPv4: 192.168.5.86/24
+		eno4 (ec:eb:b8:8a:eb:27)
+		IPv4: 192.168.5.14/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
-ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz
-ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz
-ПАМЯТЬ 01 | 64 GB - 2933 - DDR4 3200 - CPU0_DIMM_A0
-ПАМЯТЬ 03 | 64 GB - 2933 - DDR4 3200 - CPU0_DIMM_B0
-ПАМЯТЬ 05 | 64 GB - 2933 - DDR4 3200 - CPU0_DIMM_C0
-ПАМЯТЬ 07 | 64 GB - 2933 - DDR4 3200 - CPU0_DIMM_D0
-ПАМЯТЬ 09 | 64 GB - 2933 - DDR4 3200 - CPU0_DIMM_E0
-ПАМЯТЬ 11 | 64 GB - 2933 - DDR4 3200 - CPU0_DIMM_F0
-ПАМЯТЬ 13 | 64 GB - 2933 - DDR4 3200 - CPU0_DIMM_G0
-ПАМЯТЬ 15 | 64 GB - 2933 - DDR4 3200 - CPU0_DIMM_H0
-ПАМЯТЬ 17 | 64 GB - 2933 - DDR4 3200 - CPU1_DIMM_A0
-ПАМЯТЬ 19 | 64 GB - 2933 - DDR4 3200 - CPU1_DIMM_B0
-ПАМЯТЬ 21 | 64 GB - 2933 - DDR4 3200 - CPU1_DIMM_C0
-ПАМЯТЬ 23 | 64 GB - 2933 - DDR4 3200 - CPU1_DIMM_D0
-ПАМЯТЬ 25 | 64 GB - 2933 - DDR4 3200 - CPU1_DIMM_E0
-ПАМЯТЬ 27 | 64 GB - 2933 - DDR4 3200 - CPU1_DIMM_F0
-ПАМЯТЬ 29 | 64 GB - 2933 - DDR4 3200 - CPU1_DIMM_G0
-ПАМЯТЬ 31 | 64 GB - 2933 - DDR4 3200 - CPU1_DIMM_H0
-ПЛАТФОРМА B7129F83AV8E4HR-N-HE - TCO2614G0061
-ДИСК (447.13 GiB)
-ДИСК (447.13 GiB)
+ПРОЦЕССОР 01 - Intel(R) Xeon(R) CPU E5-2667 v4 @ 3.20GHz
+ПРОЦЕССОР 02 - Intel(R) Xeon(R) CPU E5-2667 v4 @ 3.20GHz
+ПАМЯТЬ 01 | 32 GB - 2400 - DDR4 2400 - PROC 1 DIMM 1
+ПАМЯТЬ 04 | 32 GB - 2400 - DDR4 2400 - PROC 1 DIMM 4
+ПАМЯТЬ 09 | 32 GB - 2400 - DDR4 2400 - PROC 1 DIMM 9
+ПАМЯТЬ 12 | 32 GB - 2400 - DDR4 2400 - PROC 1 DIMM 12
+ПАМЯТЬ 13 | 32 GB - 2400 - DDR4 2400 - PROC 2 DIMM 1
+ПАМЯТЬ 16 | 32 GB - 2400 - DDR4 2400 - PROC 2 DIMM 4
+ПАМЯТЬ 21 | 32 GB - 2400 - DDR4 2400 - PROC 2 DIMM 9
+ПАМЯТЬ 24 | 32 GB - 2400 - DDR4 2400 - PROC 2 DIMM 12
+ПЛАТФОРМА ProLiant DL360 Gen9 - 6CU814K4EL
+ДИСК (0.50 GiB)
+ДИСК (0.75 GiB)
 ДИСК (29.30 GiB)
-ДИСК (2980.82 GiB)
-ДИСК (2980.82 GiB)
-ДИСК (2980.82 GiB)
-ДИСК (2980.82 GiB)
 
 ```
 ---
-2026-12-02 11:37:38
+2026-12-02 14:20:12
