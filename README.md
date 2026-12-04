@@ -5,17 +5,17 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
 	PowerEdge C4140 	(SN: 26GJ643)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	4 December 2026, Friday, 07:07 (UTC)
+	4 December 2026, Friday, 07:25 (UTC)
 
 	Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
 	Sockets: 2, Cores per socket: 18
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 0.56 0.21 0.08
+	Load Average (1m, 5m, 15m): 0.64 0.22 0.08
 
-	Memory size: 376.52 GiB
-	Memory used: 6.01 GiB
-	Memory free: 371.81 GiB
+	Memory size: 125.51 GiB
+	Memory used: 4.42 GiB
+	Memory free: 121.38 GiB
 
 	Drives:
 		Drive: /dev/sda (223.57 GiB)
@@ -34,7 +34,7 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
 		eno2 (24:6e:96:0a:1f:3a)
 		IPv4: 192.168.5.21/24
-		RX: 0.01 GiB, TX: 0.00 GiB
+		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
@@ -42,16 +42,8 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
 ПАМЯТЬ 01 | 32 GB - 2666 - DDR4 2666 - A1
 ПАМЯТЬ 02 | 32 GB - 2666 - DDR4 2666 - A2
-ПАМЯТЬ 03 | 32 GB - 2666 - DDR4 2666 - A3
-ПАМЯТЬ 04 | 32 GB - 2666 - DDR4 2666 - A4
-ПАМЯТЬ 05 | 32 GB - 2666 - DDR4 2666 - A5
-ПАМЯТЬ 06 | 32 GB - 2666 - DDR4 2666 - A6
 ПАМЯТЬ 13 | 32 GB - 2666 - DDR4 2666 - B1
 ПАМЯТЬ 14 | 32 GB - 2666 - DDR4 2666 - B2
-ПАМЯТЬ 15 | 32 GB - 2666 - DDR4 2666 - B3
-ПАМЯТЬ 16 | 32 GB - 2666 - DDR4 2666 - B4
-ПАМЯТЬ 17 | 32 GB - 2666 - DDR4 2666 - B5
-ПАМЯТЬ 18 | 32 GB - 2666 - DDR4 2666 - B6
 ПЛАТФОРМА PowerEdge C4140 - 26GJ643
 ДИСК (223.57 GiB)
 ДИСК (223.57 GiB)
@@ -59,4 +51,4 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
 ```
 ---
-2026-12-04 07:07:39
+2026-12-04 07:25:49
