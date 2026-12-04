@@ -3,23 +3,23 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	ProLiant DL360 Gen10 	(SN: SGH015Y4GZ)
+	PowerEdge C4140 	(SN: 26GJ643)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	4 December 2026, Friday, 04:14 (UTC)
+	4 December 2026, Friday, 07:07 (UTC)
 
 	Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
 	Sockets: 2, Cores per socket: 18
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 2.19 0.72 0.26
+	Load Average (1m, 5m, 15m): 0.56 0.21 0.08
 
-	Memory size: 692.54 GiB
-	Memory used: 7.95 GiB
-	Memory free: 687.03 GiB
+	Memory size: 376.52 GiB
+	Memory used: 6.01 GiB
+	Memory free: 371.81 GiB
 
 	Drives:
-		Drive: /dev/sda (894.25 GiB)
-		Drive: /dev/sdb (0.00 GiB)
+		Drive: /dev/sda (223.57 GiB)
+		Drive: /dev/sdb (223.57 GiB)
 		Drive: /dev/sdc (29.30 GiB)
 
 	Network Interfaces:
@@ -28,34 +28,35 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno5 (48:df:37:ac:19:fe)
-		IPv4: 192.168.5.6/24
-		RX: 0.02 GiB, TX: 0.00 GiB
+		eno1 (24:6e:96:0a:1f:38)
+		IPv4: 192.168.5.19/24
+		RX: 0.01 GiB, TX: 0.00 GiB
 
-		eno6 (48:df:37:ac:19:ff)
-		RX: 0.00 GiB, TX: 0.00 GiB
+		eno2 (24:6e:96:0a:1f:3a)
+		IPv4: 192.168.5.21/24
+		RX: 0.01 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
-ПАМЯТЬ 01 | 64 GB - 2666 - DDR4 2666 - PROC 1 DIMM 1
-ПАМЯТЬ 03 | 64 GB - 2666 - DDR4 2666 - PROC 1 DIMM 3
-ПАМЯТЬ 05 | 64 GB - 2666 - DDR4 2666 - PROC 1 DIMM 5
-ПАМЯТЬ 08 | 64 GB - 2666 - DDR4 2666 - PROC 1 DIMM 8
-ПАМЯТЬ 10 | 64 GB - Unknown - DDR4 2666 - PROC 1 DIMM 10
-ПАМЯТЬ 12 | 64 GB - 2666 - DDR4 2666 - PROC 1 DIMM 12
-ПАМЯТЬ 13 | 64 GB - 2666 - DDR4 2666 - PROC 2 DIMM 1
-ПАМЯТЬ 15 | 64 GB - 2666 - DDR4 2666 - PROC 2 DIMM 3
-ПАМЯТЬ 17 | 64 GB - 2666 - DDR4 2666 - PROC 2 DIMM 5
-ПАМЯТЬ 20 | 64 GB - 2666 - DDR4 2666 - PROC 2 DIMM 8
-ПАМЯТЬ 22 | 64 GB - 2666 - DDR4 2666 - PROC 2 DIMM 10
-ПАМЯТЬ 24 | 64 GB - 2666 - DDR4 2666 - PROC 2 DIMM 12
 ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
 ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
-ПЛАТФОРМА ProLiant DL360 Gen10 - SGH015Y4GZ
-ДИСК (894.25 GiB)
-ДИСК (0.00 GiB)
+ПАМЯТЬ 01 | 32 GB - 2666 - DDR4 2666 - A1
+ПАМЯТЬ 02 | 32 GB - 2666 - DDR4 2666 - A2
+ПАМЯТЬ 03 | 32 GB - 2666 - DDR4 2666 - A3
+ПАМЯТЬ 04 | 32 GB - 2666 - DDR4 2666 - A4
+ПАМЯТЬ 05 | 32 GB - 2666 - DDR4 2666 - A5
+ПАМЯТЬ 06 | 32 GB - 2666 - DDR4 2666 - A6
+ПАМЯТЬ 13 | 32 GB - 2666 - DDR4 2666 - B1
+ПАМЯТЬ 14 | 32 GB - 2666 - DDR4 2666 - B2
+ПАМЯТЬ 15 | 32 GB - 2666 - DDR4 2666 - B3
+ПАМЯТЬ 16 | 32 GB - 2666 - DDR4 2666 - B4
+ПАМЯТЬ 17 | 32 GB - 2666 - DDR4 2666 - B5
+ПАМЯТЬ 18 | 32 GB - 2666 - DDR4 2666 - B6
+ПЛАТФОРМА PowerEdge C4140 - 26GJ643
+ДИСК (223.57 GiB)
+ДИСК (223.57 GiB)
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-12-04 04:14:31
+2026-12-04 07:07:39
