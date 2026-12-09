@@ -3,23 +3,25 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	ProLiant DL380 Gen10 	(SN: 2M282003MX)
+	ProLiant DL360 Gen10 	(SN: MXQ00406GZ)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	9 December 2026, Wednesday, 08:06 (UTC)
+	9 December 2026, Wednesday, 14:14 (UTC)
 
-	Intel(R) Xeon(R) Gold 6146 CPU @ 3.20GHz
+	Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
 	Sockets: 2, Cores per socket: 12
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 1.92 1.03 0.41
+	Load Average (1m, 5m, 15m): 1.81 0.92 0.37
 
-	Memory size: 125.43 GiB
-	Memory used: 3.85 GiB
-	Memory free: 121.84 GiB
+	Memory size: 251.43 GiB
+	Memory used: 5.02 GiB
+	Memory free: 247.21 GiB
 
 	Drives:
 		Drive: /dev/sda (0.00 GiB)
 		Drive: /dev/sdb (29.30 GiB)
+		Drive: /dev/nvme1n1 (2980.82 GiB)
+		Drive: /dev/nvme0n1 (2980.82 GiB)
 
 	Network Interfaces:
 		lo (00:00:00:00:00:00)
@@ -27,34 +29,37 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno1 (d0:67:26:d6:78:98)
-		IPv4: 192.168.5.62/24
+		eno1 (08:f1:ea:7d:f3:2c)
+		IPv4: 192.168.5.161/24
 		RX: 0.01 GiB, TX: 0.00 GiB
 
-		eno2 (d0:67:26:d6:78:99)
-		IPv4: 192.168.5.63/24
+		eno2 (08:f1:ea:7d:f3:2d)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno3 (d0:67:26:d6:78:9a)
-		IPv4: 192.168.5.64/24
+		eno3 (08:f1:ea:7d:f3:2e)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno4 (d0:67:26:d6:78:9b)
-		IPv4: 192.168.5.66/24
+		eno4 (08:f1:ea:7d:f3:2f)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
+ПАМЯТЬ 03 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 3
+ПАМЯТЬ 05 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 5
 ПАМЯТЬ 08 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 8
 ПАМЯТЬ 10 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 10
+ПАМЯТЬ 15 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 3
+ПАМЯТЬ 17 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 5
 ПАМЯТЬ 20 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 8
 ПАМЯТЬ 22 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 10
-ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6146 CPU @ 3.20GHz
-ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6146 CPU @ 3.20GHz
-ПЛАТФОРМА ProLiant DL380 Gen10 - 2M282003MX
+ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
+ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
+ПЛАТФОРМА ProLiant DL360 Gen10 - MXQ00406GZ
 ДИСК (0.00 GiB)
 ДИСК (29.30 GiB)
+ДИСК (2980.82 GiB)
+ДИСК (2980.82 GiB)
 
 ```
 ---
-2026-12-09 08:06:36
+2026-12-09 14:14:16
