@@ -5,17 +5,17 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
 	ProLiant DL360 Gen9 	(SN: 6CU814K4E1)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	11 December 2026, Friday, 12:59 (UTC)
+	11 December 2026, Friday, 13:07 (UTC)
 
 	Intel(R) Xeon(R) CPU E5-2697A v4 @ 2.60GHz
 	Sockets: 2, Cores per socket: 16
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 1.01 0.29 0.10
+	Load Average (1m, 5m, 15m): 0.78 0.26 0.10
 
 	Memory size: 251.75 GiB
-	Memory used: 5.10 GiB
-	Memory free: 247.45 GiB
+	Memory used: 5.00 GiB
+	Memory free: 247.56 GiB
 
 	Drives:
 		Drive: /dev/sda (29.30 GiB)
@@ -27,20 +27,20 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 		eno1 (ec:eb:b8:8a:0c:d4)
-		IPv4: 192.168.5.110/24
-		RX: 0.01 GiB, TX: 0.00 GiB
+		IPv4: 192.168.5.115/24
+		RX: 0.00 GiB, TX: 0.00 GiB
 
 		eno2 (ec:eb:b8:8a:0c:d5)
-		IPv4: 192.168.5.111/24
+		IPv4: 192.168.5.117/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 		eno3 (ec:eb:b8:8a:0c:d6)
-		IPv4: 192.168.5.112/24
+		IPv4: 192.168.5.116/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 		eno4 (ec:eb:b8:8a:0c:d7)
-		IPv4: 192.168.5.113/24
-		RX: 0.00 GiB, TX: 0.00 GiB
+		IPv4: 192.168.5.114/24
+		RX: 0.01 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
@@ -55,4 +55,4 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
 ```
 ---
-2026-12-11 12:59:22
+2026-12-11 13:07:52
