@@ -3,23 +3,22 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	ProLiant DL360 Gen10 	(SN: SGH015Y4GZ)
+	ProLiant DL360 Gen9 	(SN: 6CU814K4E1)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	11 December 2026, Friday, 07:12 (UTC)
+	11 December 2026, Friday, 12:59 (UTC)
 
-	Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz
-	Sockets: 2, Cores per socket: 24
+	Intel(R) Xeon(R) CPU E5-2697A v4 @ 2.60GHz
+	Sockets: 2, Cores per socket: 16
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 0.75 0.30 0.11
+	Load Average (1m, 5m, 15m): 1.01 0.29 0.10
 
-	Memory size: 62.54 GiB
-	Memory used: 4.03 GiB
-	Memory free: 58.48 GiB
+	Memory size: 251.75 GiB
+	Memory used: 5.10 GiB
+	Memory free: 247.45 GiB
 
 	Drives:
-		Drive: /dev/sda (0.00 GiB)
-		Drive: /dev/sdb (29.30 GiB)
+		Drive: /dev/sda (29.30 GiB)
 
 	Network Interfaces:
 		lo (00:00:00:00:00:00)
@@ -27,24 +26,33 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno5 (48:df:37:17:a7:c8)
-		IPv4: 192.168.5.43/24
-		RX: 0.02 GiB, TX: 0.00 GiB
+		eno1 (ec:eb:b8:8a:0c:d4)
+		IPv4: 192.168.5.110/24
+		RX: 0.01 GiB, TX: 0.00 GiB
 
-		eno6 (48:df:37:17:a7:c9)
-		IPv4: 192.168.5.45/24
+		eno2 (ec:eb:b8:8a:0c:d5)
+		IPv4: 192.168.5.111/24
+		RX: 0.00 GiB, TX: 0.00 GiB
+
+		eno3 (ec:eb:b8:8a:0c:d6)
+		IPv4: 192.168.5.112/24
+		RX: 0.00 GiB, TX: 0.00 GiB
+
+		eno4 (ec:eb:b8:8a:0c:d7)
+		IPv4: 192.168.5.113/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
-ПАМЯТЬ 08 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 8
-ПАМЯТЬ 20 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 8
-ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz
-ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz
-ПЛАТФОРМА ProLiant DL360 Gen10 - SGH015Y4GZ
-ДИСК (0.00 GiB)
+ПРОЦЕССОР 01 - Intel(R) Xeon(R) CPU E5-2697A v4 @ 2.60GHz
+ПРОЦЕССОР 02 - Intel(R) Xeon(R) CPU E5-2697A v4 @ 2.60GHz
+ПАМЯТЬ 09 | 64 GB - 2400 - DDR4 2400 - PROC 1 DIMM 9
+ПАМЯТЬ 12 | 64 GB - 2400 - DDR4 2400 - PROC 1 DIMM 12
+ПАМЯТЬ 21 | 64 GB - 2400 - DDR4 2400 - PROC 2 DIMM 9
+ПАМЯТЬ 24 | 64 GB - 2400 - DDR4 2400 - PROC 2 DIMM 12
+ПЛАТФОРМА ProLiant DL360 Gen9 - 6CU814K4E1
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-12-11 07:12:37
+2026-12-11 12:59:22
