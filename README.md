@@ -3,24 +3,22 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	PowerEdge C4140 	(SN: 26GJ643)
+	ProLiant DL360 Gen9 	(SN: 6CU7433K2W)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	21 December 2026, Monday, 07:21 (UTC)
+	22 December 2026, Tuesday, 09:08 (UTC)
 
-	Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
-	Sockets: 2, Cores per socket: 18
+	Intel(R) Xeon(R) CPU E5-2643 v4 @ 3.40GHz
+	Sockets: 2, Cores per socket: 6
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 0.58 0.16 0.05
+	Load Average (1m, 5m, 15m): 0.85 0.28 0.10
 
-	Memory size: 125.51 GiB
-	Memory used: 2.33 GiB
-	Memory free: 123.32 GiB
+	Memory size: 755.76 GiB
+	Memory used: 7.86 GiB
+	Memory free: 750.72 GiB
 
 	Drives:
-		Drive: /dev/sda (223.57 GiB)
-		Drive: /dev/sdb (223.57 GiB)
-		Drive: /dev/sdc (29.30 GiB)
+		Drive: /dev/sda (29.30 GiB)
 
 	Network Interfaces:
 		lo (00:00:00:00:00:00)
@@ -28,35 +26,53 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno1np0 (e4:43:4b:3a:2e:86)
-		IPv4: 169.254.32.0/16
+		eno1 (f4:03:43:5a:6f:48)
+		IPv4: 192.168.5.114/24
+		RX: 0.01 GiB, TX: 0.00 GiB
+
+		eno2 (f4:03:43:5a:6f:49)
+		IPv4: 192.168.5.115/24
+		RX: 0.01 GiB, TX: 0.00 GiB
+
+		eno3 (f4:03:43:5a:6f:4a)
+		IPv4: 192.168.5.116/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno3 (e4:43:4b:3a:2e:a6)
-		IPv4: 192.168.5.17/24
-		RX: 0.01 GiB, TX: 0.00 GiB
-
-		eno4 (e4:43:4b:3a:2e:a7)
-		IPv4: 192.168.5.18/24
-		RX: 0.01 GiB, TX: 0.00 GiB
-
-		eno2np1 (e4:43:4b:3a:2e:88)
-		IPv4: 169.254.208.223/16
+		eno4 (f4:03:43:5a:6f:4b)
+		IPv4: 192.168.5.117/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
-ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
-ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz
-ПАМЯТЬ 01 | 32 GB - 2666 - DDR4 2666 - A1
-ПАМЯТЬ 02 | 32 GB - 2666 - DDR4 2666 - A2
-ПАМЯТЬ 13 | 32 GB - 2666 - DDR4 2666 - B1
-ПАМЯТЬ 14 | 32 GB - 2666 - DDR4 2666 - B2
-ПЛАТФОРМА PowerEdge C4140 - 26GJ643
-ДИСК (223.57 GiB)
-ДИСК (223.57 GiB)
+ПРОЦЕССОР 01 - Intel(R) Xeon(R) CPU E5-2643 v4 @ 3.40GHz
+ПРОЦЕССОР 02 - Intel(R) Xeon(R) CPU E5-2643 v4 @ 3.40GHz
+ПАМЯТЬ 01 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 1
+ПАМЯТЬ 02 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 2
+ПАМЯТЬ 03 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 3
+ПАМЯТЬ 04 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 4
+ПАМЯТЬ 05 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 5
+ПАМЯТЬ 06 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 6
+ПАМЯТЬ 07 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 7
+ПАМЯТЬ 08 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 8
+ПАМЯТЬ 09 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 9
+ПАМЯТЬ 10 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 10
+ПАМЯТЬ 11 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 11
+ПАМЯТЬ 12 | 32 GB - 1866 - DDR4 2400 - PROC 1 DIMM 12
+ПАМЯТЬ 13 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 1
+ПАМЯТЬ 14 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 2
+ПАМЯТЬ 15 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 3
+ПАМЯТЬ 16 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 4
+ПАМЯТЬ 17 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 5
+ПАМЯТЬ 18 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 6
+ПАМЯТЬ 19 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 7
+ПАМЯТЬ 20 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 8
+ПАМЯТЬ 21 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 9
+ПАМЯТЬ 22 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 10
+ПАМЯТЬ 23 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 11
+ПАМЯТЬ 24 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 12
+ПЛАТФОРМА ProLiant DL360 Gen9 - 6CU7433K2W
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-12-21 07:21:52
+2026-12-22 09:08:05
