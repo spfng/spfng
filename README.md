@@ -3,19 +3,19 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	ProLiant DL360 Gen9 	(SN: 6CU7433K2W)
+	ProLiant DL360 Gen9 	(SN: 6CU7433S64)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	23 December 2026, Wednesday, 08:48 (UTC)
+	23 December 2026, Wednesday, 09:02 (UTC)
 
 	Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
 	Sockets: 2, Cores per socket: 20
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 0.62 0.16 0.05
+	Load Average (1m, 5m, 15m): 0.72 0.18 0.06
 
 	Memory size: 755.75 GiB
-	Memory used: 5.19 GiB
-	Memory free: 753.29 GiB
+	Memory used: 5.12 GiB
+	Memory free: 753.37 GiB
 
 	Drives:
 		Drive: /dev/sda (29.30 GiB)
@@ -26,21 +26,21 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno1 (f4:03:43:5a:6f:48)
-		IPv4: 192.168.5.114/24
+		eno1 (f4:03:43:5b:fb:0c)
+		IPv4: 192.168.5.236/24
 		RX: 0.01 GiB, TX: 0.00 GiB
 
-		eno2 (f4:03:43:5a:6f:49)
-		IPv4: 192.168.5.115/24
+		eno2 (f4:03:43:5b:fb:0d)
+		IPv4: 192.168.5.237/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno3 (f4:03:43:5a:6f:4a)
-		IPv4: 192.168.5.116/24
+		eno3 (f4:03:43:5b:fb:0e)
+		IPv4: 192.168.5.235/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno4 (f4:03:43:5a:6f:4b)
-		IPv4: 192.168.5.117/24
-		RX: 0.00 GiB, TX: 0.00 GiB
+		eno4 (f4:03:43:5b:fb:0f)
+		IPv4: 192.168.5.238/24
+		RX: 0.01 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
@@ -70,9 +70,9 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 ПАМЯТЬ 22 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 10
 ПАМЯТЬ 23 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 11
 ПАМЯТЬ 24 | 32 GB - 1866 - DDR4 2400 - PROC 2 DIMM 12
-ПЛАТФОРМА ProLiant DL360 Gen9 - 6CU7433K2W
+ПЛАТФОРМА ProLiant DL360 Gen9 - 6CU7433S64
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-12-23 08:48:04
+2026-12-23 09:02:22
