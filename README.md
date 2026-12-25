@@ -3,22 +3,24 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	ProLiant DL360 Gen10 Plus 	(SN: SGHD2FLTKM)
+	ProLiant DL385 Gen10 Plus v2 	(SN: SGH228Y7RF)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	25 December 2026, Friday, 07:43 (UTC)
+	25 December 2026, Friday, 10:35 (UTC)
 
-	Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
-	Sockets: 2, Cores per socket: 32
-	VMX-Virtualisation
+	AMD EPYC 7A23 48-Core Processor
+	Sockets: 2, Cores per socket: 48
+	SVM-Virtualisation
 
-	Load Average (1m, 5m, 15m): 0.74 0.31 0.12
+	Load Average (1m, 5m, 15m): 1.17 0.43 0.15
 
-	Memory size: 503.56 GiB
-	Memory used: 6.84 GiB
-	Memory free: 498.50 GiB
+	Memory size: 251.59 GiB
+	Memory used: 6.70 GiB
+	Memory free: 245.67 GiB
 
 	Drives:
-		Drive: /dev/sda (29.30 GiB)
+		Drive: /dev/sda (3576.98 GiB)
+		Drive: /dev/sdb (3576.98 GiB)
+		Drive: /dev/sdc (29.30 GiB)
 
 	Network Interfaces:
 		lo (00:00:00:00:00:00)
@@ -26,45 +28,39 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		ens10f0 (8c:84:74:e9:73:84)
-		IPv4: 192.168.5.139/24
+		ens10f0np0 (bc:97:e1:a7:79:7a)
+		IPv4: 192.168.5.61/24
 		RX: 0.01 GiB, TX: 0.00 GiB
 
-		ens10f1 (8c:84:74:e9:73:85)
-		IPv4: 192.168.5.140/24
-		RX: 0.00 GiB, TX: 0.00 GiB
-
-		ens10f2 (8c:84:74:e9:73:86)
-		IPv4: 192.168.5.141/24
-		RX: 0.00 GiB, TX: 0.00 GiB
-
-		ens10f3 (8c:84:74:e9:73:87)
-		IPv4: 192.168.5.142/24
+		ens10f1np1 (bc:97:e1:a7:79:7b)
+		IPv4: 192.168.5.62/24
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
-ПАМЯТЬ 01 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 1
-ПАМЯТЬ 03 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 3
-ПАМЯТЬ 05 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 5
-ПАМЯТЬ 07 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 7
-ПАМЯТЬ 10 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 10
-ПАМЯТЬ 12 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 12
-ПАМЯТЬ 14 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 14
-ПАМЯТЬ 16 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 16
-ПАМЯТЬ 17 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 1
-ПАМЯТЬ 19 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 3
-ПАМЯТЬ 21 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 5
-ПАМЯТЬ 23 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 7
-ПАМЯТЬ 26 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 10
-ПАМЯТЬ 28 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 12
-ПАМЯТЬ 30 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 14
-ПАМЯТЬ 32 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 16
-ПРОЦЕССОР 01 - Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
-ПРОЦЕССОР 02 - Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
-ПЛАТФОРМА ProLiant DL360 Gen10 Plus - SGHD2FLTKM
+ПАМЯТЬ 01 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 1
+ПАМЯТЬ 03 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 3
+ПАМЯТЬ 05 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 5
+ПАМЯТЬ 07 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 7
+ПАМЯТЬ 10 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 10
+ПАМЯТЬ 12 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 12
+ПАМЯТЬ 14 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 14
+ПАМЯТЬ 16 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 16
+ПАМЯТЬ 17 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 1
+ПАМЯТЬ 19 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 3
+ПАМЯТЬ 21 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 5
+ПАМЯТЬ 23 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 7
+ПАМЯТЬ 26 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 10
+ПАМЯТЬ 28 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 12
+ПАМЯТЬ 30 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 14
+ПАМЯТЬ 32 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 16
+ПРОЦЕССОР 01 - AMD EPYC 7A23 48-Core Processor
+ПРОЦЕССОР 02 - AMD EPYC 7A23 48-Core Processor
+ПЛАТФОРМА ProLiant DL385 Gen10 Plus v2 - SGH228Y7RF
+ДИСК (3576.98 GiB)
+ДИСК (3576.98 GiB)
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-12-25 07:43:26
+2026-12-25 10:35:38
