@@ -3,19 +3,19 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	PowerEdge R740xd 	(SN: 8RGH8F3)
+	ProLiant DL385 Gen10 Plus v2 	(SN: SGH228Y7RF)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	30 December 2026, Wednesday, 06:32 (UTC)
+	30 December 2026, Wednesday, 08:01 (UTC)
 
-	Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
-	Sockets: 2, Cores per socket: 12
-	VMX-Virtualisation
+	AMD EPYC 7A23 48-Core Processor
+	Sockets: 2, Cores per socket: 48
+	SVM-Virtualisation
 
-	Load Average (1m, 5m, 15m): 0.25 0.06 0.02
+	Load Average (1m, 5m, 15m): 1.03 0.32 0.12
 
-	Memory size: 125.51 GiB
-	Memory used: 1.86 GiB
-	Memory free: 123.80 GiB
+	Memory size: 251.59 GiB
+	Memory used: 6.68 GiB
+	Memory free: 245.69 GiB
 
 	Drives:
 		Drive: /dev/sda (29.30 GiB)
@@ -26,36 +26,37 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno1 (b0:83:fe:de:72:4d)
-		IPv4: 192.168.5.148/24
+		ens10f0np0 (bc:97:e1:a7:79:7a)
+		IPv4: 192.168.5.61/24
+		RX: 0.00 GiB, TX: 0.00 GiB
+
+		ens10f1np1 (bc:97:e1:a7:79:7b)
+		IPv4: 192.168.5.62/24
 		RX: 0.01 GiB, TX: 0.00 GiB
-
-		eno2 (b0:83:fe:de:72:4e)
-		IPv4: 192.168.5.149/24
-		RX: 0.00 GiB, TX: 0.00 GiB
-
-		eno3 (b0:83:fe:de:72:4f)
-		IPv4: 192.168.5.150/24
-		RX: 0.00 GiB, TX: 0.00 GiB
-
-		eno4 (b0:83:fe:de:72:50)
-		IPv4: 192.168.5.151/24
-		RX: 0.00 GiB, TX: 0.00 GiB
-
-		idrac (2c:ea:7f:ad:2c:7c)
-		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
-ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
-ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
-ПАМЯТЬ 01 | 32 GB - 2933 - DDR4 2933 - A1
-ПАМЯТЬ 02 | 32 GB - 2933 - DDR4 2933 - A2
-ПАМЯТЬ 13 | 32 GB - 2933 - DDR4 2933 - B1
-ПАМЯТЬ 14 | 32 GB - 2933 - DDR4 2933 - B2
-ПЛАТФОРМА PowerEdge R740xd - 8RGH8F3
+ПАМЯТЬ 01 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 1
+ПАМЯТЬ 03 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 3
+ПАМЯТЬ 05 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 5
+ПАМЯТЬ 07 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 7
+ПАМЯТЬ 10 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 10
+ПАМЯТЬ 12 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 12
+ПАМЯТЬ 14 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 14
+ПАМЯТЬ 16 | 16 GB - 3200 - DDR4 3200 - PROC 1 DIMM 16
+ПАМЯТЬ 17 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 1
+ПАМЯТЬ 19 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 3
+ПАМЯТЬ 21 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 5
+ПАМЯТЬ 23 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 7
+ПАМЯТЬ 26 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 10
+ПАМЯТЬ 28 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 12
+ПАМЯТЬ 30 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 14
+ПАМЯТЬ 32 | 16 GB - 3200 - DDR4 3200 - PROC 2 DIMM 16
+ПРОЦЕССОР 01 - AMD EPYC 7A23 48-Core Processor
+ПРОЦЕССОР 02 - AMD EPYC 7A23 48-Core Processor
+ПЛАТФОРМА ProLiant DL385 Gen10 Plus v2 - SGH228Y7RF
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-12-30 06:32:16
+2026-12-30 08:01:45
