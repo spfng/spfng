@@ -3,23 +3,22 @@
 ```
 NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 
-	ProLiant DL360 Gen10 	(SN: MXQ00100X5)
+	PowerEdge R740xd 	(SN: 8RGH8F3)
 	Running on Linux 6.12.117+deb13-amd64 x86_64
-	28 December 2026, Monday, 08:48 (UTC)
+	30 December 2026, Wednesday, 05:45 (UTC)
 
-	Intel(R) Xeon(R) Gold 6148 CPU @ 2.40GHz
-	Sockets: 2, Cores per socket: 20
+	Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
+	Sockets: 2, Cores per socket: 12
 	VMX-Virtualisation
 
-	Load Average (1m, 5m, 15m): 1.25 0.80 0.33
+	Load Average (1m, 5m, 15m): 0.81 0.27 0.10
 
-	Memory size: 377.42 GiB
-	Memory used: 5.74 GiB
-	Memory free: 372.98 GiB
+	Memory size: 376.53 GiB
+	Memory used: 5.90 GiB
+	Memory free: 371.93 GiB
 
 	Drives:
-		Drive: /dev/sda (0.00 GiB)
-		Drive: /dev/sdb (29.30 GiB)
+		Drive: /dev/sda (29.30 GiB)
 
 	Network Interfaces:
 		lo (00:00:00:00:00:00)
@@ -27,42 +26,41 @@ NETBOOT.RU PROJECT COPYRIGHT (C) Spoofing <spoofing@spfng.com>, 2026
 		IPv6: ::1/128
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno1 (94:40:c9:df:14:ac)
-		IPv4: 192.168.5.84/24
+		eno1 (b0:83:fe:de:72:4d)
+		IPv4: 192.168.5.148/24
+		RX: 0.01 GiB, TX: 0.00 GiB
+
+		eno2 (b0:83:fe:de:72:4e)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno2 (94:40:c9:df:14:ad)
-		IPv4: 192.168.5.85/24
+		eno3 (b0:83:fe:de:72:4f)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno3 (94:40:c9:df:14:ae)
-		IPv4: 192.168.5.83/24
+		eno4 (b0:83:fe:de:72:50)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
-		eno4 (94:40:c9:df:14:af)
-		IPv4: 192.168.5.86/24
+		idrac (2c:ea:7f:ad:2c:7c)
 		RX: 0.00 GiB, TX: 0.00 GiB
 
 	APT: 1 updates available
 
-ПАМЯТЬ 01 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 1
-ПАМЯТЬ 03 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 3
-ПАМЯТЬ 05 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 5
-ПАМЯТЬ 08 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 8
-ПАМЯТЬ 10 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 10
-ПАМЯТЬ 12 | 32 GB - 2666 - DDR4 2666 - PROC 1 DIMM 12
-ПАМЯТЬ 13 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 1
-ПАМЯТЬ 15 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 3
-ПАМЯТЬ 17 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 5
-ПАМЯТЬ 20 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 8
-ПАМЯТЬ 22 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 10
-ПАМЯТЬ 24 | 32 GB - 2666 - DDR4 2666 - PROC 2 DIMM 12
-ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6148 CPU @ 2.40GHz
-ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6148 CPU @ 2.40GHz
-ПЛАТФОРМА ProLiant DL360 Gen10 - MXQ00100X5
-ДИСК (0.00 GiB)
+ПРОЦЕССОР 01 - Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
+ПРОЦЕССОР 02 - Intel(R) Xeon(R) Gold 6246 CPU @ 3.30GHz
+ПАМЯТЬ 01 | 32 GB - 2933 - DDR4 2933 - A1
+ПАМЯТЬ 02 | 32 GB - 2933 - DDR4 2933 - A2
+ПАМЯТЬ 03 | 32 GB - 2933 - DDR4 2933 - A3
+ПАМЯТЬ 04 | 32 GB - 2933 - DDR4 2933 - A4
+ПАМЯТЬ 05 | 32 GB - 2933 - DDR4 2933 - A5
+ПАМЯТЬ 06 | 32 GB - 2933 - DDR4 2933 - A6
+ПАМЯТЬ 13 | 32 GB - 2933 - DDR4 2933 - B1
+ПАМЯТЬ 14 | 32 GB - 2933 - DDR4 2933 - B2
+ПАМЯТЬ 15 | 32 GB - 2933 - DDR4 2933 - B3
+ПАМЯТЬ 16 | 32 GB - 2933 - DDR4 2933 - B4
+ПАМЯТЬ 17 | 32 GB - 2933 - DDR4 2933 - B5
+ПАМЯТЬ 18 | 32 GB - 2933 - DDR4 2933 - B6
+ПЛАТФОРМА PowerEdge R740xd - 8RGH8F3
 ДИСК (29.30 GiB)
 
 ```
 ---
-2026-12-28 08:48:45
+2026-12-30 05:45:50
